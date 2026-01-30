@@ -231,7 +231,7 @@ class YandexMusicTester:
             # Указываем ссылку на плейлист
             playlist_url = "https://music.yandex.ru/playlists/lk.39a422ea-9d5e-4bd3-8d57-100697295c36"
             print(f"  Перехожу по ссылке: {playlist_url}")
-            
+    
             # Переходим на страницу плейлиста
             self.driver.get(playlist_url)
             time.sleep(3)
